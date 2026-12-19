@@ -55,6 +55,7 @@ Los cuatro documentos finales están en [`docs/pdf/`](docs/pdf/). Se generan des
 | 📘 [**Manual técnico**](docs/pdf/manual_tecnico.pdf) ([fuente](docs/manual_tecnico.md)) | Evaluación técnica | Arquitectura de dos procesadores, sensado, control, máquina de estados, autolocalización, simulador, parámetros y glosario |
 | 📗 [**Manual de uso**](docs/pdf/manual_uso.pdf) ([fuente](docs/manual_uso.md)) | Operación en pista | Encendido, salida desde cualquier esquina, calibración desde la web, ajuste del movimiento y solución de fallas |
 | 📙 [**Bitácora de diseño**](docs/pdf/historial_cambios.pdf) ([fuente](docs/historial_cambios.md)) | Proceso de ingeniería | 59 etapas desde la V1: problema, hipótesis, cambio, pruebas, decisiones y lecciones |
+| 🎓 [**Lecciones aprendidas**](LECCIONES.md) | Proyectos siguientes | Checklist y lecciones del robot para aplicar desde el inicio en el próximo proyecto |
 | 🛠️ [Manual de armado](docs/manual_ensamble.pdf) · [BOM](docs/bom.csv) · [cables](docs/cables.csv) | Construcción | Ensamble paso a paso, lista de materiales y arnés |
 | 🔌 [Diagrama de conexiones](docs/diagrama_conexiones.pdf) | Construcción | Alimentación, puente H, bus I²C y líneas XSHUT |
 | 🧭 [Documento técnico de la UNO Q](docs/uno_q.md) · [Guía de programación](docs/GUIA_PROGRAMACION.md) | Referencia | Justificación de la placa y cómo programar ambas iteraciones |
@@ -224,6 +225,8 @@ El chasis es **paramétrico en OpenSCAD**. Pasó por entre 20 y 50 iteraciones d
 | [`atmega328p/`](atmega328p/) | Iteración A, respaldo: firmware *bare-metal* en C++ para UNO R3 / Nano con flood-fill y mapa en EEPROM |
 | [`chasis/`](chasis/) | Modelo OpenSCAD, STL para imprimir, renders y planos (`chasis.pdf`) |
 | [`docs/`](docs/) | Manuales, bitácora, BOM, diagramas y scripts que generan los PDF |
+| [`tools/`](tools/) | `mapa.py`: genera `MAPA.md` (mapa del repo) y búsquedas cortas |
+| [`LECCIONES.md`](LECCIONES.md) | Lecciones aprendidas y checklist para el siguiente proyecto |
 
 ---
 
