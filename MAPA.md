@@ -5,14 +5,15 @@ Claude: lee esto antes de explorar. Carpeta: `mapa.py <carpeta>` · archivo: `ma
 
 | Carpeta | Archivos | Qué hay |
 |---|--:|---|
-| `./` | 134 | raíz: CLAUDE.md, LECCIONES.md, README.md |
+| `./` | 135 | raíz: CLAUDE.md, LECCIONES.md, README.md |
 | [atmega328p/](atmega328p/README.md) | 20 | Robot de laberinto – Arduino UNO R3 (ATmega328P) |
 | `atmega328p/img/` | 2 | conexiones_nano.png, diagrama.py |
 | `atmega328p/laberinto/` | 17 | LICENCIA_VL53L0X.txt, Makefile, VL53L0X.cpp … |
 | `chasis/` | 45 | chasis.pdf, chasis.scad, generar_pdf.py … |
 | `chasis/img/` | 29 | det_arnes.png, det_insertos.png, det_l298.png … |
 | `chasis/stl/` | 12 | cabeza_camara.stl, capucha_color.stl, cuna_motor.stl … |
-| `docs/` | 34 | GUIA_PROGRAMACION.md, bom.csv, cables.csv … |
+| `docs/` | 35 | GUIA_PROGRAMACION.md, bom.csv, cables.csv … |
+| `docs/assets/` | 1 | banner.svg |
 | `docs/img/` | 6 | choque.svg, pista_foto.jpg, pista_mapa.png … |
 | `docs/pdf/` | 5 | documento_entrega_final.pdf, historial_cambios.pdf, manual_jueces.pdf … |
 | `docs/video/` | 1 | corrida2.mp4 |

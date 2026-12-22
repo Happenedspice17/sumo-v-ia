@@ -18,7 +18,7 @@ Charles no revisa GitHub: lo que entregues es lo que queda. Por eso:
 - Los PDF de `docs/pdf/` son la referencia vigente. Si cambias un `.md` de `docs/`, regenera su PDF en el mismo PR.
 - Cambios de lógica en `uno_q*/python/main.py` se prueban en su `sim/` (mismo código) antes de subir.
 - Cada cambio de producto va como etapa en `docs/historial_cambios.md` (problema, cambio, prueba, decisión).
-- `graphify-out/` es una foto del 11-nov citada en la bitácora: no se consulta ni se actualiza.
+- `graphify-out/` (foto del grafo del 11-nov que cita la bitácora) se quitó del árbol el 22-dic y está en `.gitignore`. Si hace falta verla: `git show d2c2e4c:graphify-out/GRAPH_REPORT.md`. No se regenera.
 - No hay CI: la verificación es correr los comandos de abajo.
 
 ## Rutas: lee MAPA.md antes de explorar
@@ -47,7 +47,7 @@ Tras crear, mover o borrar archivos corre `python3 tools/mapa.py` y sube `MAPA.m
 | Renders y planos del chasis | `python3 chasis/renders.py` (openscad + xvfb-run) → `python3 chasis/generar_pdf.py` |
 | Firmware ATmega (iteración A) | `make -C atmega328p/laberinto` (avr-gcc) · cargar: `make -C atmega328p/laberinto cargar PUERTO=...` |
 
-Los simuladores de `uno_q/sim/` tienen los mismos comandos para la v1.
+Para la v1, `uno_q/sim/` tiene `partida.py`, `corre.py` y `barrido.py` con los mismos comandos (no tiene `repite.py` ni `reconstruye.py`).
 
 ## Terminado es
 - **Lógica del robot:** `py_compile` limpio, `repite.py --prueba` en OK y `partida.py 300 normal` sin bajar llegadas contra la versión anterior; etapa nueva en la bitácora.
