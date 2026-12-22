@@ -1,9 +1,10 @@
 <div align="center">
 
-# 🤖 Robot resolvedor de laberintos
+<img src="docs/assets/banner.svg" alt="Robot de laberinto · Arduino UNO Q" width="100%">
 
-### Microcontroladores 2 · Arduino UNO Q (STM32U585 + Qualcomm QRB2210)
+### 🤖 Robot resolvedor de laberintos · Microcontroladores 2 · Arduino UNO Q (STM32U585 + Qualcomm QRB2210)
 
+![Estado](https://img.shields.io/badge/estado-terminado%20·%20nov%202026-2ea44f)
 ![Plataforma](https://img.shields.io/badge/plataforma-Arduino%20UNO%20Q-00979D?logo=arduino&logoColor=white)
 ![MCU](https://img.shields.io/badge/tiempo%20real-STM32U585%20·%20Zephyr-03234B)
 ![Linux](https://img.shields.io/badge/decisión-Debian%20·%20Python%20·%20OpenCV-3776AB?logo=python&logoColor=white)
@@ -17,6 +18,25 @@
 *Robot diferencial de 120 × 120 mm que sale desde cualquier esquina, se ubica solo comparando lo que ven sus láser con el mapa de la pista, se detiene en la meta amarilla y en la siguiente corrida recorre la ruta más corta conocida.*
 
 </div>
+
+> ✅ **Proyecto terminado.** Compitió en noviembre de 2026 y quedó en **2.º lugar (2:06.4)**. Los documentos finales son la Revisión B9 (19 nov 2026). Lo aprendido para el siguiente proyecto está en [`LECCIONES.md`](LECCIONES.md).
+
+---
+
+## 📑 Índice
+- [Resultado en competencia](#-resultado-en-competencia)
+- [Equipo](#-equipo)
+- [Documentación para evaluar el proyecto](#-documentación-para-evaluar-el-proyecto)
+- [El problema](#-el-problema)
+- [Arquitectura](#-arquitectura-dos-procesadores-dos-dominios-de-tiempo)
+- [Máquina de estados](#-máquina-de-estados)
+- [Decisiones de ingeniería](#-decisiones-de-ingeniería-y-por-qué)
+- [Resultados en pista](#-resultados-en-pista)
+- [Hardware](#-hardware)
+- [Estructura del repositorio](#️-estructura-del-repositorio)
+- [Inicio rápido](#-inicio-rápido)
+- [Para Claude y otras IAs](#-para-claude-y-otras-ias)
+- [Licencia](#-licencia)
 
 ---
 
@@ -254,3 +274,11 @@ python3 docs/generar_manuales.py
 ```bash
 python3 chasis/generar_pdf.py
 ```
+
+---
+
+## 🤖 Para Claude y otras IAs
+Lee [`CLAUDE.md`](CLAUDE.md) y [`MAPA.md`](MAPA.md) antes de explorar; usa `python3 tools/mapa.py <carpeta|archivo>` en vez de abrir archivos completos. Las lecciones para proyectos siguientes están en [`LECCIONES.md`](LECCIONES.md).
+
+## 📄 Licencia
+[MIT](LICENSE) © 2026 Happenedspice17. El driver del VL53L0X de `atmega328p/laberinto/` conserva su propia licencia ([`LICENCIA_VL53L0X.txt`](atmega328p/laberinto/LICENCIA_VL53L0X.txt)).
